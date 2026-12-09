@@ -26,10 +26,6 @@ AWS 기반 데이터 파이프라인과 데이터 플랫폼을 직접 구축하�
     <img src="https://img.shields.io/badge/Tech%20Blog-20C997?style=for-the-badge&logo=velog&logoColor=white"/>
   </a>
   &nbsp;
-  <a href="https://dugout.cloud/">
-    <img src="https://img.shields.io/badge/Dugout-dugout.cloud-8b5cf6?style=for-the-badge&logoColor=white"/>
-  </a>
-  &nbsp;
   <a href="mailto:kimsam0923@gmail.com">
     <img src="https://img.shields.io/badge/kimsam0923@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
@@ -233,16 +229,25 @@ AWS 기반 데이터 파이프라인과 데이터 플랫폼을 직접 구축하�
 | 2025.11 | 제2회 CO-SHOW 빅데이터 분야 | 🏆 부산광역시장상 |
 | 2025.08 | 제2회 전국대학 SW 성과 공유 포럼 | 🥇 최우수상 · 동아대학교 총장상 |
 
-### Certifications
+### 자격증 / 수료
+
+#### 자격증
 
 | 취득일 | 자격증 |
 |--------|--------|
-| 2026.08 | Databricks Certified Data Engineer Associate |
-| 2026.03 | AWS Certified Machine Learning Engineer - Associate |
-| 2026.01 | AWS Certified Data Engineer - Associate |
+| 2026.11 | [AWS Certified Developer - Associate](https://www.credly.com/badges/0e072350-d8ec-4f61-b895-d72bf9849d2a/public_url) |
+| 2026.08 | [Databricks Certified Data Engineer Associate](https://credentials.databricks.com/6a08b2b0-a070-4a2d-8720-84c7604b42ed#acc.radgXyDw) |
+| 2026.03 | [AWS Certified Machine Learning Engineer - Associate](https://www.credly.com/badges/977ebc3c-69ce-4298-a9b6-2f00089eefdb/public_url) |
+| 2026.01 | [AWS Certified Data Engineer - Associate](https://www.credly.com/badges/d2aeddac-1ad1-48e5-af03-56dfe26f2e5c/public_url) |
 | 2025.09 | 정보처리기사 |
 | 2025.06 | ADsP |
 | 2024.09 | SQLD |
+
+#### 수료
+
+| 과정 | 기관 |
+|------|------|
+| 2025 DATA VENTURE 문제해결 Challenge 수료 (AWS AI & Cloud 교육 이수) | 서울대학교 |
 
 ---
 
